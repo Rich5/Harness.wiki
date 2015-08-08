@@ -7,7 +7,7 @@ For the purposes of this guide, and clarity, the Harness payload is the server a
 
 ## Native Client
 
-The native Harness handler is contained within the _PSHandler_ module. The _PSHandler_ module implements the special command `^import-module` that gives Harness the ability to import modules across the wire without staging PowerShell scripts on a web server. _PSHandler_ is currently an experimental handler utilizing the Python asyncio library included in the Python 3.4 and above; however using asyncio is **not** required and implementing the `^import-module` command in other handlers should be straight forward. See Development for implementation details.
+The native Harness handler is contained within the _PSHandler_ module. The _PSHandler_ module implements the special command `^import-module` that gives Harness the ability to import modules across the wire without staging PowerShell scripts on a web server. _PSHandler_ is currently an experimental handler utilizing the Python asyncio library included in the Python 3.4 and above; however using asyncio is **not** required and implementing the `^import-module` command in other handlers should be straight forward. See [Development](https://github.com/Rich5/Harness/wiki/Development) section for implementation details.
 
 
 
