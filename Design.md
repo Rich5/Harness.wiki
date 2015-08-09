@@ -16,7 +16,7 @@ Harness is intended to allow the user to utilize their own PowerShell scripts as
 
 # Multi-line Input
 
-One of the nice features of the native PowerShell.exe in that users can enter multi-line input. This makes it easy to construct simple functions or more complex command sequences on the fly. Harness implements multi-line input using a simple accumulator loop in conjunction with a PowerShell syntax parser. Every command sent to the server is check for syntax errors. If parse error is triggered the server sets a flag, changes the prompt (e.g. >>) to indicate multi-line input, and starts accumulating input. To break out of multi-line input use the `^end` special command rather than attempt CTRL-C.
+One of the nice features of the native PowerShell.exe in that users can enter multi-line input. This makes it easy to construct simple functions or more complex command sequences on the fly. Harness implements multi-line input using a simple accumulator loop in conjunction with a PowerShell syntax parser. Every command sent to the server is checked for syntax errors. If parse errors are found the server sets a flag, changes the prompt (e.g. >>) to indicate multi-line input, and starts accumulating input until the script is complete. To break out of multi-line input use the `^end` special command rather than attempt CTRL-C.
 
 
 
