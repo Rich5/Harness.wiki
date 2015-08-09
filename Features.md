@@ -14,3 +14,4 @@
 * Ability to run background jobs
 * Improved error checking and correction for imported scripts
 * Sleep
+* Implement all feasible host methods
