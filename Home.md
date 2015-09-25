@@ -1,7 +1,7 @@
 
 # About
 
-This wiki is intended to serve as a both a usage and development guide for Harness. 
+This wiki is intended to serve as both a usage and development guide for Harness. 
 
 # Description
 
