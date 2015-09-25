@@ -7,4 +7,4 @@ There is really nothing very advanced about how Harness imports modules across t
 3. The client then opens the local ps1 file and sends it as a byte stream to the server.
 4. Once the transfer is complete the client then sends a closing `</rf>` tag to the server to indicate it's ok to process the script
 
-**NOTE**: There is a known bug where the module sometimes gets mangled during the transfer. There is syntax checking built into the server, so you may get an error asking to resend the file. However, at times the imported module may pass the parser check, but still returns a PowerShell error. A temporary fix action is to try to import the module again (this usually works). Future releases will implement an encoding scheme (probably just Base64) that will hopefully fix this issue.
+
