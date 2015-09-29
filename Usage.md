@@ -12,7 +12,8 @@
 
 * Cause the shell to sleep and schedule a callback for a future time.
 
-    Examples: 
+    Examples:
+
         `^sleep +30s`
         `^sleep 09/25/2015 02:55`
 
