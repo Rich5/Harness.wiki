@@ -12,9 +12,9 @@
 
 * Cause the shell to sleep and schedule a callback for a future time.
 
-    Examples: `^sleep +30s`
-
-              `^sleep 09/25/2015 02:55`
+    Examples: 
+        `^sleep +30s`
+        `^sleep 09/25/2015 02:55`
 
 `^enable-format`
 
