@@ -14,8 +14,8 @@
 
     Examples:
 
-        `^sleep +30s`
-        `^sleep 09/25/2015 02:55`
+        ^sleep +30s
+        ^sleep 09/25/2015 02:55
 
 `^enable-format`
 
